@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 36]]",
  "force_daily": false,
- "last_daily": "2026-11-27",
+ "last_daily": "2026-11-28",
  "last_seen_ts": "1795823449.183579",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -535,6 +535,12 @@
    "paperId": "5411062c6113a5fe2052c8d15429b9d6f65627dc",
    "title": "Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training",
    "url": "https://arxiv.org/abs/2611.31427"
+  },
+  "1795904345.959089": {
+   "feedback": null,
+   "paperId": "5f721d70ff2f5ab5ac4af0725a155c4aae15509f",
+   "title": "Evo$^2$: Evolving the Evolver through Weight-Harness Co-Evolution",
+   "url": "https://arxiv.org/abs/2610.13025"
   }
  },
  "seed_cache": {},
@@ -582,6 +588,10 @@
   "5ee15c1568740433334dda8d0371bea8285d8fd3": {
    "date": "2026-10-19",
    "title": "Verify Less, Evolve More: Training Idea-Level Critics for Verification-Efficient ML Evolving Agents"
+  },
+  "5f721d70ff2f5ab5ac4af0725a155c4aae15509f": {
+   "date": "2026-11-28",
+   "title": "Evo$^2$: Evolving the Evolver through Weight-Harness Co-Evolution"
   },
   "6116dcf16c15992d5439b93a4fbec5db1224ecf1": {
    "date": "2026-10-24",
