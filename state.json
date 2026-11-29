@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 36]]",
  "force_daily": false,
- "last_daily": "2026-11-28",
+ "last_daily": "2026-11-29",
  "last_seen_ts": "1795904345.959089",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -541,6 +541,12 @@
    "paperId": "5f721d70ff2f5ab5ac4af0725a155c4aae15509f",
    "title": "Evo$^2$: Evolving the Evolver through Weight-Harness Co-Evolution",
    "url": "https://arxiv.org/abs/2610.13025"
+  },
+  "1795990999.190899": {
+   "feedback": null,
+   "paperId": "c755fde33479ffb46f8562e16ce8f4f19844a945",
+   "title": "ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL",
+   "url": "https://arxiv.org/abs/2611.18533"
   }
  },
  "seed_cache": {},
@@ -676,6 +682,10 @@
   "c087faadad41a881e8f87ef10249b9f66ff7566b": {
    "date": "2026-10-16",
    "title": "Co-RL: Unsupervised Reasoning Emerges from Diverse Cohort in Multi-agent RL"
+  },
+  "c755fde33479ffb46f8562e16ce8f4f19844a945": {
+   "date": "2026-11-29",
+   "title": "ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL"
   },
   "c7d2e20c676b7a5fd2d1f2c24ae115fb191e2315": {
    "date": "2026-11-04",
