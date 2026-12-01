@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 36]]",
  "force_daily": false,
- "last_daily": "2026-11-29",
+ "last_daily": "2026-11-30",
  "last_seen_ts": "1795990999.190899",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -547,6 +547,12 @@
    "paperId": "c755fde33479ffb46f8562e16ce8f4f19844a945",
    "title": "ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL",
    "url": "https://arxiv.org/abs/2611.18533"
+  },
+  "1796105976.887519": {
+   "feedback": null,
+   "paperId": "7e288bca34d7a53b7288962ec5c8a495d4dc58ef",
+   "title": "Stateless Language Agents: Scaling Long-Horizon Automated Research",
+   "url": "https://arxiv.org/abs/2610.07625"
   }
  },
  "seed_cache": {},
@@ -634,6 +640,10 @@
   "7cee769da204998f0dfaf28fc88c27f6d5bac90e": {
    "date": "2026-11-05",
    "title": "Consolidating Reasoning with Test-Time Training"
+  },
+  "7e288bca34d7a53b7288962ec5c8a495d4dc58ef": {
+   "date": "2026-11-30",
+   "title": "Stateless Language Agents: Scaling Long-Horizon Automated Research"
   },
   "7ea00fe69b7c77a3ad6bda017bdecfa2cd036227": {
    "date": "2026-10-21",
