@@ -1,8 +1,8 @@
 {
- "collapse_sig": "[[18, 36]]",
+ "collapse_sig": "[[18, 45]]",
  "force_daily": false,
- "last_daily": "2026-11-30",
- "last_seen_ts": "1795990999.190899",
+ "last_daily": "2026-12-02",
+ "last_seen_ts": "1796105976.887519",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
   "2405.07987": "66de49b3dcbbf0cca535335d597f94b702e2b95a",
@@ -553,6 +553,12 @@
    "paperId": "7e288bca34d7a53b7288962ec5c8a495d4dc58ef",
    "title": "Stateless Language Agents: Scaling Long-Horizon Automated Research",
    "url": "https://arxiv.org/abs/2610.07625"
+  },
+  "1796217893.468259": {
+   "feedback": null,
+   "paperId": "a083e479510bc34d8ba5f1f3706a858432e202e8",
+   "title": "VERA: Scaling Verifiable Environments for Agentic co-Evolution",
+   "url": "https://arxiv.org/abs/2610.05923"
   }
  },
  "seed_cache": {},
@@ -668,6 +674,10 @@
   "9d9188d723751f13f86cf701d2e5551f0f73793c": {
    "date": "2026-10-22",
    "title": "SRPO: Self-Reflective Policy Optimization for Long-Horizon Reasoning"
+  },
+  "a083e479510bc34d8ba5f1f3706a858432e202e8": {
+   "date": "2026-12-02",
+   "title": "VERA: Scaling Verifiable Environments for Agentic co-Evolution"
   },
   "ad4e73a612e1d0ada569dbca06c51332fb8803ec": {
    "date": "2026-10-20",
