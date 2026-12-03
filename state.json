@@ -2,7 +2,7 @@
  "collapse_sig": "[[18, 45]]",
  "force_daily": false,
  "last_daily": "2026-12-02",
- "last_seen_ts": "1796217893.468259",
+ "last_seen_ts": "1796255198.048409",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
   "2405.07987": "66de49b3dcbbf0cca535335d597f94b702e2b95a",
@@ -139,6 +139,11 @@
    "added": "2026-11-02T11:13:29.149690-08:00",
    "source": "shared",
    "title": "Evolving Agent Teams"
+  },
+  "30c636b61669840b46425795e5d6c4e507b60419": {
+   "added": "2026-12-03T08:27:08.687271-08:00",
+   "source": "shared",
+   "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards"
   },
   "4525115dd8208d729f61ce1eb30747fbc570a293": {
    "added": "2026-11-04T16:18:02.154925-08:00",
