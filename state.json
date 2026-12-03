@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 45]]",
  "force_daily": false,
- "last_daily": "2026-12-02",
+ "last_daily": "2026-12-03",
  "last_seen_ts": "1796255198.048409",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -44,6 +44,7 @@
   "2610.36848": "1639722492ef3f5ecb792f60ecbcc609edc7086b",
   "2610.40649": "d1b8d3f825cda293f9d4fb9ae462696354f67d08",
   "2611.11725": "cd2a2e81ab5b86ee61e57890f0edd57f98bfd4a7",
+  "2611.41862": "30c636b61669840b46425795e5d6c4e507b60419",
   "a multi agent system for automating scientific discovery": "ddaac3c134274b3f40f8bcbad705d80b00af3198",
   "artificial generational intelligence cultural accumulation in reinforcement learning": "7c5f045a64dbc7340b842d89e1c2817c50676046",
   "biomnibench process level evaluation of llm agents for real world biomedical research biorxiv": "f374b9b3ea2f834ccb52485707398ebb5b497198",
@@ -564,6 +565,12 @@
    "paperId": "a083e479510bc34d8ba5f1f3706a858432e202e8",
    "title": "VERA: Scaling Verifiable Environments for Agentic co-Evolution",
    "url": "https://arxiv.org/abs/2610.05923"
+  },
+  "1796319644.390429": {
+   "feedback": null,
+   "paperId": "da498a354cb5fe435aa8e00d24f87e44b5f7fe0c",
+   "title": "Self-Evaluating Recursive Agents",
+   "url": "https://arxiv.org/abs/2610.04902"
   }
  },
  "seed_cache": {},
@@ -727,6 +734,10 @@
   "d8cbe50004fa5f711269d0c67de0fa926e78723a": {
    "date": "2026-10-18",
    "title": "SIPO: Unifying Reinforcement Learning with On-Policy Self-Distillation"
+  },
+  "da498a354cb5fe435aa8e00d24f87e44b5f7fe0c": {
+   "date": "2026-12-03",
+   "title": "Self-Evaluating Recursive Agents"
   },
   "e27ae00aade4a6ed0c94b4a8c0ed169ae2006603": {
    "date": "2026-10-27",
