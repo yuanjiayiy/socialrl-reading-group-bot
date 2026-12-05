@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 45]]",
  "force_daily": false,
- "last_daily": "2026-12-04",
+ "last_daily": "2026-12-05",
  "last_seen_ts": "1796424903.370979",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -577,6 +577,12 @@
    "paperId": "e32cae950659cf3242ab46927f4641e99f9eac48",
    "title": "Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both",
    "url": "https://arxiv.org/abs/2611.19700"
+  },
+  "1796509989.075149": {
+   "feedback": null,
+   "paperId": "c7241840391a179619b7a6ca96a911c47d4d3f9c",
+   "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
+   "url": "https://arxiv.org/abs/2611.31185"
   }
  },
  "seed_cache": {},
@@ -720,6 +726,10 @@
   "c087faadad41a881e8f87ef10249b9f66ff7566b": {
    "date": "2026-10-16",
    "title": "Co-RL: Unsupervised Reasoning Emerges from Diverse Cohort in Multi-agent RL"
+  },
+  "c7241840391a179619b7a6ca96a911c47d4d3f9c": {
+   "date": "2026-12-05",
+   "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting"
   },
   "c755fde33479ffb46f8562e16ce8f4f19844a945": {
    "date": "2026-11-29",
