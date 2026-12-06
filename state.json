@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 45]]",
  "force_daily": false,
- "last_daily": "2026-12-05",
+ "last_daily": "2026-12-06",
  "last_seen_ts": "1796509989.075149",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -583,6 +583,12 @@
    "paperId": "c7241840391a179619b7a6ca96a911c47d4d3f9c",
    "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
    "url": "https://arxiv.org/abs/2611.31185"
+  },
+  "1796596363.159209": {
+   "feedback": null,
+   "paperId": "662966f95d6789fd951c4de8a8b51e7a7c8750a5",
+   "title": "Reflective Prompt Optimization of a Deep-Research Agent: A Topic-Disjoint, Multi-Seed Protocol for Measuring Transferable Gains and Prompt-Level Overfitting",
+   "url": "https://arxiv.org/abs/2610.12601"
   }
  },
  "seed_cache": {},
@@ -642,6 +648,10 @@
   "63882b07cbeefccfc077485cb1cd1551d51cc085": {
    "date": "2026-11-24",
    "title": "How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?"
+  },
+  "662966f95d6789fd951c4de8a8b51e7a7c8750a5": {
+   "date": "2026-12-06",
+   "title": "Reflective Prompt Optimization of a Deep-Research Agent: A Topic-Disjoint, Multi-Seed Protocol for Measuring Transferable Gains and Prompt-Level Overfitting"
   },
   "6940423e79360933d46ecfb5bd7dd8c2cb57c3b9": {
    "date": "2026-10-22",
