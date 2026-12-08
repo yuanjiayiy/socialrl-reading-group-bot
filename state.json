@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 45]]",
  "force_daily": false,
- "last_daily": "2026-12-06",
+ "last_daily": "2026-12-07",
  "last_seen_ts": "1796596363.159209",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -589,6 +589,12 @@
    "paperId": "662966f95d6789fd951c4de8a8b51e7a7c8750a5",
    "title": "Reflective Prompt Optimization of a Deep-Research Agent: A Topic-Disjoint, Multi-Seed Protocol for Measuring Transferable Gains and Prompt-Level Overfitting",
    "url": "https://arxiv.org/abs/2610.12601"
+  },
+  "1796705098.891309": {
+   "feedback": null,
+   "paperId": "ea5ad53bb05b9e41faf7fe19ea53d94b23a9d413",
+   "title": "Training the Whole Agent, Not Just the Model",
+   "url": "https://arxiv.org/abs/2610.28069"
   }
  },
  "seed_cache": {},
@@ -784,6 +790,10 @@
   "e8cc23cd882f0bd5c16ba85742a459134ae33b73": {
    "date": "2026-10-15",
    "title": "Harness Learning Enables Generalizable Test-Time Adaptation"
+  },
+  "ea5ad53bb05b9e41faf7fe19ea53d94b23a9d413": {
+   "date": "2026-12-07",
+   "title": "Training the Whole Agent, Not Just the Model"
   },
   "eb79ec13990ee2de47a1ee073da4193f8b3409e2": {
    "date": "2026-11-21",
