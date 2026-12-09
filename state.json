@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 46]]",
  "force_daily": false,
- "last_daily": "2026-12-07",
+ "last_daily": "2026-12-08",
  "last_seen_ts": "1796705098.891309",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -595,6 +595,12 @@
    "paperId": "ea5ad53bb05b9e41faf7fe19ea53d94b23a9d413",
    "title": "Training the Whole Agent, Not Just the Model",
    "url": "https://arxiv.org/abs/2610.28069"
+  },
+  "1796779942.371559": {
+   "feedback": null,
+   "paperId": "502762d3c0987ebe262293f7c15a7a972cedc1f8",
+   "title": "What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?",
+   "url": "https://arxiv.org/abs/2611.06483"
   }
  },
  "seed_cache": {},
@@ -626,6 +632,10 @@
   "4525115dd8208d729f61ce1eb30747fbc570a293": {
    "date": "2026-11-03",
    "title": "Gacha Decoding: Eliciting Diverse Generations Through Instruction Following"
+  },
+  "502762d3c0987ebe262293f7c15a7a972cedc1f8": {
+   "date": "2026-12-08",
+   "title": "What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?"
   },
   "53d8acad3b1caa80af2b6b953212b7ff99dadc04": {
    "date": "2026-11-02",
