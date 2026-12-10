@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 46]]",
  "force_daily": false,
- "last_daily": "2026-12-08",
+ "last_daily": "2026-12-09",
  "last_seen_ts": "1796779942.371559",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -601,6 +601,12 @@
    "paperId": "502762d3c0987ebe262293f7c15a7a972cedc1f8",
    "title": "What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?",
    "url": "https://arxiv.org/abs/2611.06483"
+  },
+  "1796882482.201499": {
+   "feedback": null,
+   "paperId": "fa066e4c3ddfd86aba6d030206b52e7be81d443a",
+   "title": "DeltaTTG: Training Multi-Turn Agents with a Token-to-Go Progress Meter",
+   "url": "https://arxiv.org/abs/2610.17666"
   }
  },
  "seed_cache": {},
@@ -828,6 +834,10 @@
   "f55d7bbbefc318ff2cd83c8ef3e02eeb8ad0adfe": {
    "date": "2026-11-17",
    "title": "AutoSFT: An Agentic System for Automated Data Research in Supervised Fine-Tuning"
+  },
+  "fa066e4c3ddfd86aba6d030206b52e7be81d443a": {
+   "date": "2026-12-09",
+   "title": "DeltaTTG: Training Multi-Turn Agents with a Token-to-Go Progress Meter"
   },
   "ff40d59d42a159729e3e37de5bdefbc4684832b6": {
    "date": "2026-11-19",
