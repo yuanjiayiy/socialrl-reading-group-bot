@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 46]]",
  "force_daily": false,
- "last_daily": "2026-12-09",
+ "last_daily": "2026-12-10",
  "last_seen_ts": "1796928301.635319",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -607,6 +607,12 @@
    "paperId": "fa066e4c3ddfd86aba6d030206b52e7be81d443a",
    "title": "DeltaTTG: Training Multi-Turn Agents with a Token-to-Go Progress Meter",
    "url": "https://arxiv.org/abs/2610.17666"
+  },
+  "1796975560.545109": {
+   "feedback": null,
+   "paperId": "db03a18610d7563d87d830006a18d2484280f9aa",
+   "title": "DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck",
+   "url": "https://arxiv.org/abs/2610.17184"
   }
  },
  "seed_cache": {},
@@ -786,6 +792,10 @@
   "da498a354cb5fe435aa8e00d24f87e44b5f7fe0c": {
    "date": "2026-12-03",
    "title": "Self-Evaluating Recursive Agents"
+  },
+  "db03a18610d7563d87d830006a18d2484280f9aa": {
+   "date": "2026-12-10",
+   "title": "DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck"
   },
   "e27ae00aade4a6ed0c94b4a8c0ed169ae2006603": {
    "date": "2026-10-27",
