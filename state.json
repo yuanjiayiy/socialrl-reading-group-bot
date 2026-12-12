@@ -2,7 +2,7 @@
  "collapse_sig": "[[18, 46]]",
  "force_daily": false,
  "last_daily": "2026-12-10",
- "last_seen_ts": "1796975560.545109",
+ "last_seen_ts": "1797014757.048089",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
   "2405.07987": "66de49b3dcbbf0cca535335d597f94b702e2b95a",
@@ -250,6 +250,11 @@
    "added": "2026-10-27T13:19:16.970962-07:00",
    "source": "shared",
    "title": "Bowling with ChatGPT: On the Evolving User Interactions with Conversational AI Systems"
+  },
+  "fcaca16d13d59137247f00fae96084e626ba2028": {
+   "added": "2026-12-11T20:06:30.627410-08:00",
+   "source": "shared",
+   "title": "Peer Pressure: Execution-Verified Co-Evolution of Attacker and Defender Populations for Code Security"
   }
  },
  "recs": {
