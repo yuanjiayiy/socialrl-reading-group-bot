@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 46]]",
  "force_daily": false,
- "last_daily": "2026-12-10",
+ "last_daily": "2026-12-11",
  "last_seen_ts": "1797014757.048089",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -40,6 +40,7 @@
   "2610.20563": "13a10f229219d951c36725cb10385730167b601f",
   "2610.22324": "53d8acad3b1caa80af2b6b953212b7ff99dadc04",
   "2610.22791": "6940423e79360933d46ecfb5bd7dd8c2cb57c3b9",
+  "2610.24896": "fcaca16d13d59137247f00fae96084e626ba2028",
   "2610.27296": "7aa0d0243781e629a55fe88f125d591240e9501e",
   "2610.36848": "1639722492ef3f5ecb792f60ecbcc609edc7086b",
   "2610.40649": "d1b8d3f825cda293f9d4fb9ae462696354f67d08",
@@ -618,6 +619,12 @@
    "paperId": "db03a18610d7563d87d830006a18d2484280f9aa",
    "title": "DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck",
    "url": "https://arxiv.org/abs/2610.17184"
+  },
+  "1797062281.523599": {
+   "feedback": null,
+   "paperId": "51fb3699fd56083a1ec67effb85a494e7a72d1fc",
+   "title": "Population-Based Post-Training for Large Language Models",
+   "url": "https://arxiv.org/abs/2611.29014"
   }
  },
  "seed_cache": {},
@@ -653,6 +660,10 @@
   "502762d3c0987ebe262293f7c15a7a972cedc1f8": {
    "date": "2026-12-08",
    "title": "What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?"
+  },
+  "51fb3699fd56083a1ec67effb85a494e7a72d1fc": {
+   "date": "2026-12-11",
+   "title": "Population-Based Post-Training for Large Language Models"
   },
   "53d8acad3b1caa80af2b6b953212b7ff99dadc04": {
    "date": "2026-11-02",
