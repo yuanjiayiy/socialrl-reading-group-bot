@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 46]]",
  "force_daily": false,
- "last_daily": "2026-12-11",
+ "last_daily": "2026-12-12",
  "last_seen_ts": "1797062281.523599",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -625,6 +625,12 @@
    "paperId": "51fb3699fd56083a1ec67effb85a494e7a72d1fc",
    "title": "Population-Based Post-Training for Large Language Models",
    "url": "https://arxiv.org/abs/2611.29014"
+  },
+  "1797142230.662389": {
+   "feedback": null,
+   "paperId": "9a91c4909c54fdb5d80a0bb8c25fd7b1dedfd50f",
+   "title": "To Critic Or Not To Critic",
+   "url": "https://arxiv.org/abs/2611.32013"
   }
  },
  "seed_cache": {},
@@ -748,6 +754,10 @@
   "93793a4dc01dfc67b76b2ece03d4e06648631ffd": {
    "date": "2026-10-17",
    "title": "EAU: Environment-Agent-User Co-evolution for Training User-Centric Agents"
+  },
+  "9a91c4909c54fdb5d80a0bb8c25fd7b1dedfd50f": {
+   "date": "2026-12-12",
+   "title": "To Critic Or Not To Critic"
   },
   "9d9188d723751f13f86cf701d2e5551f0f73793c": {
    "date": "2026-10-22",
