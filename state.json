@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 46]]",
  "force_daily": false,
- "last_daily": "2026-12-12",
+ "last_daily": "2026-12-13",
  "last_seen_ts": "1797142230.662389",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -631,6 +631,12 @@
    "paperId": "9a91c4909c54fdb5d80a0bb8c25fd7b1dedfd50f",
    "title": "To Critic Or Not To Critic",
    "url": "https://arxiv.org/abs/2611.32013"
+  },
+  "1797227995.060049": {
+   "feedback": null,
+   "paperId": "054ba59dcfc2469ac8ef423720e15435c23be493",
+   "title": "JoMoHa: Joint Model--Harness Optimization with Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2611.11499"
   }
  },
  "seed_cache": {},
@@ -638,6 +644,10 @@
   "024e959e1c4d8d4730a3f92d405a2e787a7b8181": {
    "date": "2026-10-28",
    "title": "Scaling Inference-Time Compute with Teams of Coding Agents"
+  },
+  "054ba59dcfc2469ac8ef423720e15435c23be493": {
+   "date": "2026-12-13",
+   "title": "JoMoHa: Joint Model--Harness Optimization with Reinforcement Learning"
   },
   "119650c978ea6c722fda2b2b0a75c3959de24102": {
    "date": "2026-11-11",
