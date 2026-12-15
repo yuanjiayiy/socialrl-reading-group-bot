@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 46]]",
  "force_daily": false,
- "last_daily": "2026-12-13",
+ "last_daily": "2026-12-15",
  "last_seen_ts": "1797227995.060049",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -637,6 +637,12 @@
    "paperId": "054ba59dcfc2469ac8ef423720e15435c23be493",
    "title": "JoMoHa: Joint Model--Harness Optimization with Reinforcement Learning",
    "url": "https://arxiv.org/abs/2611.11499"
+  },
+  "1797337290.407869": {
+   "feedback": null,
+   "paperId": "275264328ee9b1f15ad427237b6219337be722f6",
+   "title": "Environment Duels: A Microcosm of LLM Co-Evolution",
+   "url": "https://arxiv.org/abs/2610.30116"
   }
  },
  "seed_cache": {},
@@ -664,6 +670,10 @@
   "189d26f30a4d3957d358f13ccc026bd2bf340164": {
    "date": "2026-10-29",
    "title": "CoHARL: Co-Evolving Agent Policies and Executable Harnesses with Reinforcement Learning"
+  },
+  "275264328ee9b1f15ad427237b6219337be722f6": {
+   "date": "2026-12-15",
+   "title": "Environment Duels: A Microcosm of LLM Co-Evolution"
   },
   "414d2dd730575c18d98150a84fdb64655b6a0110": {
    "date": "2026-10-15",
