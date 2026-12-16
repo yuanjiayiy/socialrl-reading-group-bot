@@ -1,8 +1,8 @@
 {
  "collapse_sig": "[[18, 47]]",
  "force_daily": false,
- "last_daily": "2026-12-15",
- "last_seen_ts": "1797337290.407869",
+ "last_daily": "2026-12-16",
+ "last_seen_ts": "1797452394.543939",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
   "2405.07987": "66de49b3dcbbf0cca535335d597f94b702e2b95a",
@@ -33,6 +33,7 @@
   "2609.30063": "f56b4b610b07532c0484b6fb4234b850f396ccee",
   "2609.35738": "e8cc23cd882f0bd5c16ba85742a459134ae33b73",
   "2609.37725": "c56830348b7b4d113df72a40bf82888a9bec4e2d",
+  "2610.00492": "d1e97c94131f6f9fcbcabec34ee3773a888c5693",
   "2610.07447": "800f766c45b8b529a70f5d05dcc6871eeda26cdb",
   "2610.08993": "5ee15c1568740433334dda8d0371bea8285d8fd3",
   "2610.12176": "6116dcf16c15992d5439b93a4fbec5db1224ecf1",
@@ -231,6 +232,11 @@
    "added": "2026-11-02T11:13:27.038751-08:00",
    "source": "shared",
    "title": "Rethinking Neural Thickets Without Weight Perturbations"
+  },
+  "d1e97c94131f6f9fcbcabec34ee3773a888c5693": {
+   "added": "2026-12-16T14:50:07.838161-08:00",
+   "source": "shared",
+   "title": "EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights"
   },
   "ddaac3c134274b3f40f8bcbad705d80b00af3198": {
    "added": "2026-11-17T15:15:10.345586-08:00",
@@ -643,6 +649,12 @@
    "paperId": "275264328ee9b1f15ad427237b6219337be722f6",
    "title": "Environment Duels: A Microcosm of LLM Co-Evolution",
    "url": "https://arxiv.org/abs/2610.30116"
+  },
+  "1797461462.363079": {
+   "feedback": null,
+   "paperId": "b2e00fed2aa7d11308c48a73a54291aa96bfe68e",
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+   "url": "https://arxiv.org/abs/2612.21970"
   }
  },
  "seed_cache": {},
@@ -798,6 +810,10 @@
   "b15c46d4dc81af7754abf27ee97371fe9010faac": {
    "date": "2026-11-20",
    "title": "Traverse: Learning When to Remember, Reset, and Redirect for Long-Horizon Web Search"
+  },
+  "b2e00fed2aa7d11308c48a73a54291aa96bfe68e": {
+   "date": "2026-12-16",
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
   },
   "b438ddbe85c529f47b48632dc17402d15d8fb9a1": {
    "date": "2026-11-08",
