@@ -1,8 +1,8 @@
 {
  "collapse_sig": "[[18, 47]]",
  "force_daily": false,
- "last_daily": "2026-12-16",
- "last_seen_ts": "1797504356.839069",
+ "last_daily": "2026-12-17",
+ "last_seen_ts": "1797533101.037249",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
   "2405.07987": "66de49b3dcbbf0cca535335d597f94b702e2b95a",
@@ -655,6 +655,12 @@
    "paperId": "b2e00fed2aa7d11308c48a73a54291aa96bfe68e",
    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
    "url": "https://arxiv.org/abs/2612.21970"
+  },
+  "1797538232.777869": {
+   "feedback": null,
+   "paperId": "7c2e3b7e44f161941ebf1a418fe01049cf25005e",
+   "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+   "url": "https://arxiv.org/abs/2611.41417"
   }
  },
  "seed_cache": {},
@@ -758,6 +764,10 @@
   "78d5c8da9d739b8132332b06417fdf1224835a3c": {
    "date": "2026-10-30",
    "title": "Language Models as AI Research World Models"
+  },
+  "7c2e3b7e44f161941ebf1a418fe01049cf25005e": {
+   "date": "2026-12-17",
+   "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences"
   },
   "7cee769da204998f0dfaf28fc88c27f6d5bac90e": {
    "date": "2026-11-05",
