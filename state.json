@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 47]]",
  "force_daily": false,
- "last_daily": "2026-12-17",
+ "last_daily": "2026-12-18",
  "last_seen_ts": "1797538232.777869",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -661,6 +661,12 @@
    "paperId": "7c2e3b7e44f161941ebf1a418fe01049cf25005e",
    "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
    "url": "https://arxiv.org/abs/2611.41417"
+  },
+  "1797624941.482079": {
+   "feedback": null,
+   "paperId": "2734ac9ba296b7579c74a91f828ce5b0bda5f83d",
+   "title": "Blind Variation, Selective Retention: Improving Creative Idea Generation in AI Scientists",
+   "url": "https://arxiv.org/abs/2611.12184"
   }
  },
  "seed_cache": {},
@@ -688,6 +694,10 @@
   "189d26f30a4d3957d358f13ccc026bd2bf340164": {
    "date": "2026-10-29",
    "title": "CoHARL: Co-Evolving Agent Policies and Executable Harnesses with Reinforcement Learning"
+  },
+  "2734ac9ba296b7579c74a91f828ce5b0bda5f83d": {
+   "date": "2026-12-18",
+   "title": "Blind Variation, Selective Retention: Improving Creative Idea Generation in AI Scientists"
   },
   "275264328ee9b1f15ad427237b6219337be722f6": {
    "date": "2026-12-15",
