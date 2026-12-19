@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 47]]",
  "force_daily": false,
- "last_daily": "2026-12-18",
+ "last_daily": "2026-12-19",
  "last_seen_ts": "1797624941.482079",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -667,6 +667,12 @@
    "paperId": "2734ac9ba296b7579c74a91f828ce5b0bda5f83d",
    "title": "Blind Variation, Selective Retention: Improving Creative Idea Generation in AI Scientists",
    "url": "https://arxiv.org/abs/2611.12184"
+  },
+  "1797708398.965479": {
+   "feedback": null,
+   "paperId": "66b5e31a5a075f1c0ff6509211e0f738153432d7",
+   "title": "AdaPRA: Process Reward Agents with Adaptive Rubrics for Data Science",
+   "url": "https://arxiv.org/abs/2610.33245"
   }
  },
  "seed_cache": {},
@@ -750,6 +756,10 @@
   "662966f95d6789fd951c4de8a8b51e7a7c8750a5": {
    "date": "2026-12-06",
    "title": "Reflective Prompt Optimization of a Deep-Research Agent: A Topic-Disjoint, Multi-Seed Protocol for Measuring Transferable Gains and Prompt-Level Overfitting"
+  },
+  "66b5e31a5a075f1c0ff6509211e0f738153432d7": {
+   "date": "2026-12-19",
+   "title": "AdaPRA: Process Reward Agents with Adaptive Rubrics for Data Science"
   },
   "6940423e79360933d46ecfb5bd7dd8c2cb57c3b9": {
    "date": "2026-10-22",
