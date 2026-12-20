@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 47]]",
  "force_daily": false,
- "last_daily": "2026-12-19",
+ "last_daily": "2026-12-20",
  "last_seen_ts": "1797708398.965479",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -673,6 +673,12 @@
    "paperId": "66b5e31a5a075f1c0ff6509211e0f738153432d7",
    "title": "AdaPRA: Process Reward Agents with Adaptive Rubrics for Data Science",
    "url": "https://arxiv.org/abs/2610.33245"
+  },
+  "1797795786.236869": {
+   "feedback": null,
+   "paperId": "7786fa66663f8fade513bfe8e2110b6c392244c0",
+   "title": "REI: Learning Ideation from Repository Evolution",
+   "url": "https://arxiv.org/abs/2611.33183"
   }
  },
  "seed_cache": {},
@@ -780,6 +786,10 @@
   "7749a2067b3c329197b2750ab1172856821658a6": {
    "date": "2026-11-10",
    "title": "Planned Test-Time Scaling with Coordinated Reasoning Paths"
+  },
+  "7786fa66663f8fade513bfe8e2110b6c392244c0": {
+   "date": "2026-12-20",
+   "title": "REI: Learning Ideation from Repository Evolution"
   },
   "78d5c8da9d739b8132332b06417fdf1224835a3c": {
    "date": "2026-10-30",
