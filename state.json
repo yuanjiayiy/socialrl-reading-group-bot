@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 47]]",
  "force_daily": false,
- "last_daily": "2026-12-20",
+ "last_daily": "2026-12-21",
  "last_seen_ts": "1797795786.236869",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -679,6 +679,12 @@
    "paperId": "7786fa66663f8fade513bfe8e2110b6c392244c0",
    "title": "REI: Learning Ideation from Repository Evolution",
    "url": "https://arxiv.org/abs/2611.33183"
+  },
+  "1797893297.109729": {
+   "feedback": null,
+   "paperId": "9f4da1a2e2c206871005d42459288b53ca9288f9",
+   "title": "Waiting for G\\\"odel: Do Self-Improving Agents Improve at Improving?",
+   "url": "https://arxiv.org/abs/2612.06167"
   }
  },
  "seed_cache": {},
@@ -834,6 +840,10 @@
   "9d9188d723751f13f86cf701d2e5551f0f73793c": {
    "date": "2026-10-22",
    "title": "SRPO: Self-Reflective Policy Optimization for Long-Horizon Reasoning"
+  },
+  "9f4da1a2e2c206871005d42459288b53ca9288f9": {
+   "date": "2026-12-21",
+   "title": "Waiting for G\\\"odel: Do Self-Improving Agents Improve at Improving?"
   },
   "a083e479510bc34d8ba5f1f3706a858432e202e8": {
    "date": "2026-12-02",
