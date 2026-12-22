@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 48]]",
  "force_daily": false,
- "last_daily": "2026-12-21",
+ "last_daily": "2026-12-22",
  "last_seen_ts": "1797893297.109729",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -685,6 +685,12 @@
    "paperId": "9f4da1a2e2c206871005d42459288b53ca9288f9",
    "title": "Waiting for G\\\"odel: Do Self-Improving Agents Improve at Improving?",
    "url": "https://arxiv.org/abs/2612.06167"
+  },
+  "1797973883.927449": {
+   "feedback": null,
+   "paperId": "1855ad726e4635a39024bdc717c535d20e05685d",
+   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+   "url": "https://arxiv.org/abs/2612.31328"
   }
  },
  "seed_cache": {},
@@ -708,6 +714,10 @@
   "17c3e8f165136c6567038026f73bd77ec36525c2": {
    "date": "2026-10-31",
    "title": "UnifiedPlayers: Enhance Tool-Integrated Reasoning in Agentic Reinforcement Learning"
+  },
+  "1855ad726e4635a39024bdc717c535d20e05685d": {
+   "date": "2026-12-22",
+   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions"
   },
   "189d26f30a4d3957d358f13ccc026bd2bf340164": {
    "date": "2026-10-29",
