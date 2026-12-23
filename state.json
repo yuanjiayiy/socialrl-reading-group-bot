@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 48]]",
  "force_daily": false,
- "last_daily": "2026-12-22",
+ "last_daily": "2026-12-23",
  "last_seen_ts": "1797974917.142229",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -691,6 +691,12 @@
    "paperId": "1855ad726e4635a39024bdc717c535d20e05685d",
    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
    "url": "https://arxiv.org/abs/2612.31328"
+  },
+  "1798059568.438809": {
+   "feedback": null,
+   "paperId": "55fd7b633779ff1c3433b37e147d1fe13f631a8a",
+   "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
+   "url": "https://arxiv.org/abs/2612.09905"
   }
  },
  "seed_cache": {},
@@ -754,6 +760,10 @@
   "5411062c6113a5fe2052c8d15429b9d6f65627dc": {
    "date": "2026-11-27",
    "title": "Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training"
+  },
+  "55fd7b633779ff1c3433b37e147d1fe13f631a8a": {
+   "date": "2026-12-23",
+   "title": "ResearchWorld: Evaluating and Improving AI Research Agents"
   },
   "56adbd941af00d0966ff52afda49786f25ff009f": {
    "date": "2026-11-26",
