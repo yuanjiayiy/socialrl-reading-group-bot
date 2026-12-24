@@ -1,8 +1,8 @@
 {
  "collapse_sig": "[[18, 48]]",
  "force_daily": false,
- "last_daily": "2026-12-23",
- "last_seen_ts": "1798059568.438809",
+ "last_daily": "2026-12-24",
+ "last_seen_ts": "1798137900.814989",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
   "2405.07987": "66de49b3dcbbf0cca535335d597f94b702e2b95a",
@@ -697,6 +697,12 @@
    "paperId": "55fd7b633779ff1c3433b37e147d1fe13f631a8a",
    "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
    "url": "https://arxiv.org/abs/2612.09905"
+  },
+  "1798145902.195789": {
+   "feedback": null,
+   "paperId": "0379bf42a03825b987c473452055ea890a1c12f6",
+   "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.30014"
   }
  },
  "seed_cache": {},
@@ -704,6 +710,10 @@
   "024e959e1c4d8d4730a3f92d405a2e787a7b8181": {
    "date": "2026-10-28",
    "title": "Scaling Inference-Time Compute with Teams of Coding Agents"
+  },
+  "0379bf42a03825b987c473452055ea890a1c12f6": {
+   "date": "2026-12-24",
+   "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents"
   },
   "054ba59dcfc2469ac8ef423720e15435c23be493": {
    "date": "2026-12-13",
