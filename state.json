@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 48]]",
  "force_daily": false,
- "last_daily": "2026-12-24",
+ "last_daily": "2026-12-25",
  "last_seen_ts": "1798145902.195789",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -703,6 +703,12 @@
    "paperId": "0379bf42a03825b987c473452055ea890a1c12f6",
    "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
    "url": "https://arxiv.org/abs/2612.30014"
+  },
+  "1798232480.368629": {
+   "feedback": null,
+   "paperId": "da08f2d8b80fb52fb73c8f833d42def82260fce4",
+   "title": "From AutoResearch to Continual AutoResearch: Do Agents Learn Across Tasks?",
+   "url": "https://arxiv.org/abs/2611.05108"
   }
  },
  "seed_cache": {},
@@ -930,6 +936,10 @@
   "d8cbe50004fa5f711269d0c67de0fa926e78723a": {
    "date": "2026-10-18",
    "title": "SIPO: Unifying Reinforcement Learning with On-Policy Self-Distillation"
+  },
+  "da08f2d8b80fb52fb73c8f833d42def82260fce4": {
+   "date": "2026-12-25",
+   "title": "From AutoResearch to Continual AutoResearch: Do Agents Learn Across Tasks?"
   },
   "da498a354cb5fe435aa8e00d24f87e44b5f7fe0c": {
    "date": "2026-12-03",
