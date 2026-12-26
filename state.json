@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 48]]",
  "force_daily": false,
- "last_daily": "2026-12-25",
+ "last_daily": "2026-12-26",
  "last_seen_ts": "1798232480.368629",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -709,6 +709,12 @@
    "paperId": "da08f2d8b80fb52fb73c8f833d42def82260fce4",
    "title": "From AutoResearch to Continual AutoResearch: Do Agents Learn Across Tasks?",
    "url": "https://arxiv.org/abs/2611.05108"
+  },
+  "1798314594.285549": {
+   "feedback": null,
+   "paperId": "ea1bfcc462f45b47a7b4f91f4934ed84bcd79471",
+   "title": "Off-Policy Hindsight Distillation",
+   "url": "https://arxiv.org/abs/2612.08251"
   }
  },
  "seed_cache": {},
@@ -968,6 +974,10 @@
   "e8cc23cd882f0bd5c16ba85742a459134ae33b73": {
    "date": "2026-10-15",
    "title": "Harness Learning Enables Generalizable Test-Time Adaptation"
+  },
+  "ea1bfcc462f45b47a7b4f91f4934ed84bcd79471": {
+   "date": "2026-12-26",
+   "title": "Off-Policy Hindsight Distillation"
   },
   "ea5ad53bb05b9e41faf7fe19ea53d94b23a9d413": {
    "date": "2026-12-07",
