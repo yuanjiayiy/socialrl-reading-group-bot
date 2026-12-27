@@ -1,7 +1,7 @@
 {
  "collapse_sig": "[[18, 48]]",
  "force_daily": false,
- "last_daily": "2026-12-26",
+ "last_daily": "2026-12-27",
  "last_seen_ts": "1798314594.285549",
  "lookup": {
   "2006.05990": "cbe9be3a9731c13dd18fc7bdfaf8dcedfe7a5544",
@@ -715,6 +715,12 @@
    "paperId": "ea1bfcc462f45b47a7b4f91f4934ed84bcd79471",
    "title": "Off-Policy Hindsight Distillation",
    "url": "https://arxiv.org/abs/2612.08251"
+  },
+  "1798402636.874489": {
+   "feedback": null,
+   "paperId": "0a98095fa569cf82ab58bf0ca813131f765028f4",
+   "title": "ASGM: Agent System G\\\"odel Machine",
+   "url": "https://arxiv.org/abs/2612.12732"
   }
  },
  "seed_cache": {},
@@ -730,6 +736,10 @@
   "054ba59dcfc2469ac8ef423720e15435c23be493": {
    "date": "2026-12-13",
    "title": "JoMoHa: Joint Model--Harness Optimization with Reinforcement Learning"
+  },
+  "0a98095fa569cf82ab58bf0ca813131f765028f4": {
+   "date": "2026-12-27",
+   "title": "ASGM: Agent System G\\\"odel Machine"
   },
   "119650c978ea6c722fda2b2b0a75c3959de24102": {
    "date": "2026-11-11",
