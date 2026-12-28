@@ -2,7 +2,7 @@ name: paper-bot
 
 on:
   schedule:
-    - cron: "0 16 * * *"      # daily pick: 16:00 UTC = 9am Seattle (PDT) / 8am (PST)
+    - cron: "0 16 * * 1"      # daily pick: 16:00 UTC = 9am Seattle (PDT) / 8am (PST)
     - cron: "7,37 * * * *"    # every 30 min: new papers, commands, reactions, collapsing
   workflow_dispatch:
     inputs:
